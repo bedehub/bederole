@@ -124,7 +124,7 @@ export default function HomePage() {
 
       <section className="bg-neutral-100 py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold text-neutral-900 mb-12">Siaran Pers Terbaru</h2>
+          <h2 className="text-2xl font-bold text-neutral-900 mb-12">Berita</h2>
           <div className="grid md:grid-cols-2 gap-8">
             {press_releases.slice(0, 2).map((release) => (
               <Link
